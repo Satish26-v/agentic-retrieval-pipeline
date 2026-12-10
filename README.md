@@ -1,5 +1,7 @@
 # Agentic Retrieval Pipeline
 
+[![tests](https://github.com/Satish26-v/agentic-retrieval-pipeline/actions/workflows/tests.yml/badge.svg)](https://github.com/Satish26-v/agentic-retrieval-pipeline/actions/workflows/tests.yml)
+
 A production-style RAG agent: it ingests a document corpus, embeds it
 into a vector store, and answers questions through a **tool-calling
 agent loop** that searches the corpus before it answers — never from
